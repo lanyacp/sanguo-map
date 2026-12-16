@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:900px; height:383px; overflow:hidden; }
+  .cover {
+    position:relative; width:900px; height:383px;
+    background:url('images/00-cover-1200.png') center center / cover no-repeat;
+    font-family:"STSong","SimSun",serif;
+  }
+  .veil {
+    position:absolute; inset:0;
+    background:linear-gradient(90deg,
+      rgba(247,243,231,.96) 0%,
+      rgba(247,243,231,.93) 32%,
+      rgba(247,243,231,.72) 48%,
+      rgba(247,243,231,.08) 68%,
+      rgba(247,243,231,0) 100%);
+  }
+  .ink { position:absolute; left:52px; top:52px; width:520px; }
+  .kicker {
+    font-family:"Microsoft YaHei",sans-serif;
+    font-size:13px; letter-spacing:5px; color:#8c2f22; font-weight:600;
+    margin-bottom:14px;
+  }
+  .kicker span { display:inline-block; border-bottom:2px solid #8c2f22; padding-bottom:5px; }
+  h1 {
+    font-size:50px; line-height:1.18; font-weight:700;
+    color:#16291f; letter-spacing:2px;
+    text-shadow:0 1px 0 rgba(255,255,255,.5);
+  }
+  .sub {
+    margin-top:18px; font-size:17px; color:#3d5447; letter-spacing:1px;
+    font-family:"Microsoft YaHei",sans-serif;
+  }
+  .meta {
+    margin-top:22px; display:flex; align-items:center; gap:12px;
+    font-family:"Microsoft YaHei",sans-serif; font-size:12px; color:#6b7a6d; letter-spacing:1px;
+  }
+  .meta i { display:block; width:34px; height:1px; background:#9a8b6a; }
+  .axis {
+    position:absolute; right:48px; bottom:42px; width:300px; height:54px;
+    font-family:"Microsoft YaHei",sans-serif;
+  }
+  .axis .line { position:absolute; left:0; right:0; top:30px; height:2px; background:rgba(31,48,38,.55); }
+  .axis .line::after { content:""; position:absolute; right:-1px; top:-3px; border-left:7px solid rgba(31,48,38,.65); border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .dot { position:absolute; top:25px; width:12px; height:12px; border-radius:50%; background:#1d3c2b; border:2px solid #f3ecd8; box-shadow:0 0 0 1px rgba(31,48,38,.35); }
+  .dot.hot { top:22px; width:18px; height:18px; background:#a3281c; box-shadow:0 0 0 3px rgba(163,40,28,.18); }
+  .yr { position:absolute; top:42px; font-size:11px; color:#3e4c41; letter-spacing:.5px; }
+  .hotlabel { position:absolute; top:0; color:#a3281c; font-size:13px; font-weight:700; letter-spacing:1px; }
+  .seal {
+    position:absolute; right:52px; top:34px; width:42px; height:42px;
+    border:2px solid rgba(140,47,34,.75); color:rgba(140,47,34,.85);
+    font-size:15px; line-height:19px; text-align:center; padding:2px;
+    font-family:"STSong","SimSun",serif; font-weight:700;
+    transform:rotate(4deg); opacity:.9;
+  }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="veil"></div>
+  <div class="ink">
+    <div class="kicker"><span>三国 · 时空地图</span></div>
+    <h1>一张会动的<br>三国地图</h1>
+    <div class="sub">拖一条时间轴，把《三国》读成一张网</div>
+    <div class="meta"><i></i>184 — 280 年<span>·</span>45 位人物<span>·</span>12 场战役</div>
+  </div>
+  <div class="seal">三国<br>地图</div>
+  <div class="axis">
+    <div class="line"></div>
+    <div class="dot" style="left:0;"></div>
+    <div class="yr" style="left:-4px;">184</div>
+    <div class="dot hot" style="left:47%;"></div>
+    <div class="hotlabel" style="left:calc(47% - 14px);">赤壁</div>
+    <div class="yr" style="left:calc(47% - 8px);">208</div>
+    <div class="dot" style="right:6px;"></div>
+    <div class="yr" style="right:0;">280</div>
+  </div>
+</div>
+</body>
+</html>
